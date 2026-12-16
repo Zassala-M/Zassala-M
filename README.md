@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Zassala-M/Zassala-M/main/file_00000000551c8210b8e88f3e1f69db51.png"
+    width="100%"
+    alt="Capa do perfil de Zassala Mário"
+  />
+</p>
+
 Zassala Mário
 
 Estudante de Engenharia Informática | Cadete da 42 Luanda | Desenvolvedor de Software
